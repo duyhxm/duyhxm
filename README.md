@@ -36,7 +36,7 @@ As an AI-native engineer, my core strengths lie in **System Analysis, Architectu
 * **Key Implementations:** Implemented lexical matching (BM25 + TF-IDF char n-grams) paired with a semantic layer (Sentence-BERT). Optimized infrastructure costs by dynamically routing only unmatched sentences to the semantic layer, cutting processing time by 13%.
 * **Stack:** Python, Sentence-Transformers, Rank-BM25, Scikit-learn, FastAPI
 
-#### 3. [Container Code Recognition Pipeline](https://github.com/container-code-recognition)
+#### 3. Container Code Recognition Pipeline
 * **Context & Architecture:** Engineered a 5-stage CV pipeline with fail-fast logic and Pydantic type safety to extract ISO 6346 container IDs from uncontrolled real-world logistics environments.
 * **Key Implementations:** Deployed YOLOv11 for object and keypoint localization. Structured a BRISQUE+SVM quality gate to reject degraded images early, paired with a hybrid OCR module (RapidOCR/Tesseract) and algorithmic check-digit validation.
 * **Stack:** Python, PyTorch, YOLOv11, OpenCV, RapidOCR, DVC, Weights & Biases
